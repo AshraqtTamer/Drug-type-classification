@@ -75,6 +75,3 @@ y_pred = log_reg.predict(x_test)
 
 ```
 
-
-
-**Would you like me to help you expand the code to handle multi-class classification for all five drugs simultaneously instead of just binary classification?**
